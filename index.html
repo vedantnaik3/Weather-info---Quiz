@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Weather Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌦 Smart Weather & Quiz</h1>
+    <label class="switch">
+    <input type="checkbox" id="modeToggle">
+    <span class="slider"></span>
+    </label>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Check Weather</h2>
+        <input type="text" id="cityInput" placeholder="Enter City Name">
+        <button onclick="getWeather()">Get Weather</button>
+        <button onclick="getMyLocation()">Use My Location</button>
+        <div id="weatherResult"></div>
+    </div>
+
+    <div class="card">
+        <h2>Weather Quiz</h2>
+
+        <label>Select Difficulty:</label>
+        <select id="difficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+        </select>
+
+        <button onclick="startQuiz()">Start Quiz</button>
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <div id="timer"></div>
+        <div id="loader" class="loader"></div>
+        <div id="quiz"></div>
+        <p id="score"></p>
+        <button id="restartBtn" onclick="startQuiz()" style="display:none;">Restart</button>
+
+    </div>
+
+</div>
+
+<div id="leaderboard"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
